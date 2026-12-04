@@ -1,7 +1,6 @@
-
 # 👩🏻‍💻 Isadora Couto
 
-![Estudante de Ciência da Computação](https://img.shields.io/badge/Estudante-Ciência%20da%20Computação-8A63D2?style=flat-square)
+`Estudante de Ciência da Computação | Machine Learning & Inteligência Artificial`
 
 Sou Isadora Couto, estudante de Ciência da Computação na **FIAP**, com bolsa integral pelo ProUni. Tenho interesse em tecnologia, Inteligência Artificial, Machine Learning e Ciência de Dados.
 
@@ -23,31 +22,30 @@ Atualmente, meu foco é desenvolver minhas habilidades em Inteligência Artifici
 ### 🤖 Linguagens e Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,jupyter,aws,git,github,vscode&theme=dark&perline=7" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/NoSQL-59666C?style=flat-square&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,aws,git,github,vscode&theme=dark&perline=6" height="42" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" height="22" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" height="22" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" height="22" />
+  <img src="https://img.shields.io/badge/NoSQL-59666C?style=flat-square" height="22" />
 </p>
 
 ### 🤖 Estatísticas
 
-<table>
-  <tr>
-    <td width="60%">
-      <img
-        src="https://github-readme-stats.vercel.app/api?username=thvdora&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=false&locale=pt-br&card_width=520"
-        width="100%"
-      />
-    </td>
-    <td width="40%">
-      <img
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=thvdora&layout=normal&langs_count=5&theme=tokyonight&hide_border=false&locale=pt-br&card_width=340"
-        width="100%"
-      />
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://github.com/thvdora">
+    <img
+      src="https://github-readme-stats.vercel.app/api?username=thvdora&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=false&locale=pt-br&card_width=520&custom_title=Estat%C3%ADsticas%20do%20GitHub%20de%20Isadora"
+      height="195"
+      align="center"
+    />
+  </a>
+  &nbsp;
+  <a href="https://github.com/thvdora">
+    <img
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=thvdora&layout=normal&langs_count=6&theme=tokyonight&hide_border=false&locale=pt-br&card_width=340&custom_title=Tecnologias"
+      height="195"
+      align="center"
+    />
+  </a>
+</p>
