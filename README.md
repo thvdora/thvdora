@@ -37,18 +37,18 @@ com interesse em <b>IA</b>, <b>Machine Learning</b>, <b>Cloud</b> e <b>Neurotecn
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=F3B8D2" alt=""/>
 
 <!-- ====================================================== -->
-<!-- STATUS DA PLAYER -->
+<!-- MINHA JORNADA -->
 <!-- ====================================================== -->
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=14&color=D98FB3&center=true&vCenter=true&width=600&height=45&repeat=false&lines=%3E+STATUS+DA+PLAYER" alt="Status da player"/>
+<img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=14&color=D98FB3&center=true&vCenter=true&width=600&height=45&repeat=false&lines=%3E+MINHA+JORNADA" alt="Minha jornada"/>
 
 <table align="center">
-<tr><td><code>PLAYER</code></td><td>Isadora Couto (@thvdora)</td></tr>
-<tr><td><code>CLASSE</code></td><td>Estudante de Ciência da Computação</td></tr>
-<tr><td><code>GUILDA</code></td><td>FIAP</td></tr>
-<tr><td><code>ÁRVORE DE HABILIDADES</code></td><td>IA • Machine Learning • AWS Cloud</td></tr>
-<tr><td><code>MISSÃO ATUAL</code></td><td>Explorando Neurotecnologia</td></tr>
+<tr><td><code>QUEM SOU</code></td><td>Eu sou a Isadora Couto (@thvdora)</td></tr>
+<tr><td><code>O QUE ESTUDO</code></td><td>Curso Ciência da Computação</td></tr>
+<tr><td><code>ONDE ESTUDO</code></td><td>Estudo na FIAP</td></tr>
+<tr><td><code>MEUS INTERESSES</code></td><td>Me interesso por IA, Machine Learning e AWS Cloud</td></tr>
+<tr><td><code>MINHA MISSÃO ATUAL</code></td><td>Estou explorando Neurotecnologia</td></tr>
 </table>
 
 </div>
@@ -93,7 +93,7 @@ com interesse em <b>IA</b>, <b>Machine Learning</b>, <b>Cloud</b> e <b>Neurotecn
 <!-- ====================================================== -->
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=14&color=D98FB3&center=true&vCenter=true&width=600&height=45&repeat=false&lines=%3E+CONECTE-SE+COM+A+PLAYER" alt="Conecte-se com a player"/>
+<img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=14&color=D98FB3&center=true&vCenter=true&width=600&height=45&repeat=false&lines=%3E+FALE+COMIGO" alt="Fale comigo"/>
 
 <br>
 
@@ -111,3 +111,26 @@ com interesse em <b>IA</b>, <b>Machine Learning</b>, <b>Cloud</b> e <b>Neurotecn
 <!-- CONTRIBUIÇÕES E RODAPÉ -->
 <!-- ====================================================== -->
 <div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=14&color=D98FB3&center=true&vCenter=true&width=600&height=45&repeat=false&lines=%3E+MINHAS+CONTRIBUI%C3%87%C3%95ES" alt="Minhas contribuições"/>
+
+<br>
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thvdora/thvdora/output/github-contribution-grid-snake-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thvdora/thvdora/output/github-contribution-grid-snake.svg">
+<img alt="Cobrinha de contribuições rosa bebê" src="https://raw.githubusercontent.com/thvdora/thvdora/output/github-contribution-grid-snake.svg">
+</picture>
+
+<br><br>
+
+<pre>
+♡ Obrigada por visitar meu perfil.
+♡ Novas missões estão sempre carregando...
+
+APERTE START PARA CONTINUAR_
+</pre>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:F3B8D2,50:F9D6E7,100:FFF7FB" alt=""/>
+
+</div>
