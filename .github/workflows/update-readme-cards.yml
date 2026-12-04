@@ -34,23 +34,10 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=normal&langs_count=6&theme=tokyonight&hide_border=false&locale=pt-br&card_width=420&custom_title=Tecnologias&stats_format=percentages
+          options: username=${{ github.repository_owner }}&layout=normal&langs_count=3&theme=tokyonight&hide_border=false&locale=pt-br&card_width=420&custom_title=Tecnologias&stats_format=percentages
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
-
-      - name: Match statistics card dimensions
-        run: |
-          python - <<'PY'
-          from pathlib import Path
-          import re
-
-          path = Path("profile/stats.svg")
-          svg = path.read_text(encoding="utf-8")
-          svg = re.sub(r'(<svg\\b[^>]*\\bheight=")\\d+(")', r'\\g<1>285\\2', svg, count=1)
-          svg = re.sub(r'(viewBox="0 0 420 )\\d+(")', r'\\g<1>285\\2', svg, count=1)
-          path.write_text(svg, encoding="utf-8")
-          PY
 
       - name: Commit updated cards
         run: |
