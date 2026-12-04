@@ -31,12 +31,12 @@ Atualmente, meu foco é desenvolver minhas habilidades em Inteligência Artifici
 
 ### 🤖 Estatísticas
 
-<table>
+<table width="100%">
   <tr>
-    <td width="60%" valign="top">
+    <td width="50%" align="center" valign="top">
       <img src="./profile/stats.svg" alt="Estatísticas do GitHub" width="100%" />
     </td>
-    <td width="40%" valign="top">
+    <td width="50%" align="center" valign="top">
       <img src="./profile/top-langs.svg" alt="Distribuição percentual das linguagens" width="100%" />
     </td>
   </tr>
