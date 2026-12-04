@@ -25,7 +25,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=false&locale=pt-br&card_width=420&custom_title=Estat%C3%ADsticas%20do%20GitHub
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide=contribs&theme=tokyonight&hide_border=false&locale=pt-br&card_width=420&custom_title=Estat%C3%ADsticas%20do%20GitHub
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
@@ -34,10 +34,25 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=normal&langs_count=3&theme=tokyonight&hide_border=false&locale=pt-br&card_width=420&custom_title=Tecnologias&stats_format=percentages
+          options: username=${{ github.repository_owner }}&layout=normal&langs_count=3&hide=jupyter%20notebook&theme=tokyonight&hide_border=false&locale=pt-br&card_width=420&custom_title=Tecnologias&stats_format=percentages
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
+
+      - name: Normalize card dimensions
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+
+          target_height = 205
+          for filename in ("profile/stats.svg", "profile/top-langs.svg"):
+              path = Path(filename)
+              svg = path.read_text(encoding="utf-8")
+              svg = re.sub(r'(<svg\s+width=")\d+("\s+height=")\d+("\s+viewBox="0 0 \d+ )\d+(")',
+                           rf'\g<1>420\g<2>{target_height}\g<3>{target_height}\g<4>', svg, count=1)
+              path.write_text(svg, encoding="utf-8")
+          PY
 
       - name: Commit updated cards
         run: |
