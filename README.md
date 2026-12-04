@@ -1,71 +1,88 @@
 
-# 👩🏻‍💻 Isadora Couto
+<h1 align="left">👩🏻‍💻 Isadora Couto</h1>
 
-**Estudante de Ciência da Computação | Aspirante a Engenheira de Machine Learning**
+**Estudante de Ciência da Computação | Machine Learning & Inteligência Artificial**
 
-Olá! Sou Isadora Couto, estudante de Ciência da Computação na FIAP, com bolsa integral pelo ProUni. Tenho interesse em tecnologia, Inteligência Artificial, Machine Learning e Ciência de Dados.
+Sou Isadora Couto, estudante de Ciência da Computação na FIAP, com bolsa integral pelo ProUni. Tenho interesse em tecnologia, Inteligência Artificial, Machine Learning e Ciência de Dados.
 
-Estou construindo minha trajetória na área de tecnologia por meio de projetos acadêmicos e estudos independentes, buscando desenvolver minhas habilidades em programação, análise de dados e resolução de problemas.
+Minha trajetória está sendo construída por meio de projetos acadêmicos e estudos independentes, explorando diferentes áreas da computação e desenvolvendo soluções para problemas reais.
 
-Atualmente, tenho aprofundado meus conhecimentos em Python, estruturas de dados, análise de dados e fundamentos de Machine Learning. Também estudo conceitos de computação em nuvem e tecnologias AWS.
+Tenho experiência acadêmica com Python, C++, análise estatística de dados, estruturas de dados e algoritmos. Também venho aprofundando meus conhecimentos em Machine Learning, utilizando bibliotecas como NumPy e Pandas, além de estudar computação em nuvem com AWS.
 
-Meu objetivo é me tornar engenheira de Machine Learning e desenvolver soluções que utilizem dados e inteligência artificial para resolver problemas reais.
+Atualmente, meu foco é desenvolver minhas habilidades em Inteligência Artificial e Ciência de Dados, com o objetivo de me tornar engenheira de Machine Learning.
 
 ---
 
 ### 🤖 Linguagens e Tecnologias
 
-**Linguagens de programação**
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=python,cpp,mysql,git,github,vscode,aws" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
+</div>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+**Bibliotecas e ferramentas de dados**
 
-**Dados, Inteligência Artificial e Cloud**
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-
-**Ferramentas**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
 ---
 
 ### 📊 Estatísticas
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=thvdora&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thvdora&layout=compact&theme=tokyonight&locale=pt-br"/>
+  <img width="32%" src="https://komarev.com/ghpvc/?username=thvdora&label=VISUALIZA%C3%87%C3%95ES&color=E76F51&style=for-the-badge" />
+  <img width="32%" src="https://img.shields.io/github/stars/thvdora?style=for-the-badge&label=ESTRELAS&color=E5B700" />
+  <img width="32%" src="https://img.shields.io/github/followers/thvdora?style=for-the-badge&label=SEGUIDORES&color=2675C9" />
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://github.com/thvdora">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=thvdora&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=false&locale=pt-br"/>
+  </a>
+  <a href="https://github.com/thvdora">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thvdora&layout=compact&theme=tokyonight&hide_border=false&locale=pt-br"/>
+  </a>
 </div>
 
 ---
 
 ### 🚀 Projetos em Destaque
 
-- **FIAP Labs 2026:** Repositório acadêmico com projetos desenvolvidos durante a graduação.
-- **VÃO:** Projeto de sustentabilidade urbana voltado à otimização do consumo energético em passarelas.
-- **Manutenção Preditiva – Motiva:** Projeto em desenvolvimento que utiliza análise de dados e inteligência artificial para identificar possíveis falhas em equipamentos de infraestrutura.
-- **Análise de Dados FAANG:** Análise estatística comparativa de empresas de tecnologia utilizando Python e Pandas.
-- **Rota Livre:** Projeto de inteligência artificial voltado à identificação e organização de informações sobre acessibilidade.
+- **FIAP Labs 2026:** Repositório que reúne projetos e atividades desenvolvidos durante minha graduação em Ciência da Computação.
+- **VÃO:** Solução tecnológica voltada à sustentabilidade urbana, com foco na otimização do consumo energético em passarelas.
+- **Manutenção Preditiva – Motiva:** Projeto em desenvolvimento que explora análise de dados e inteligência artificial para identificação de possíveis falhas em equipamentos de infraestrutura.
+- **Análise Estatística FAANG:** Projeto de análise comparativa de empresas de tecnologia utilizando Python, Pandas e conceitos estatísticos.
+- **Rota Livre:** Projeto de inteligência artificial voltado à organização e identificação de informações relacionadas à acessibilidade.
 
 ---
 
 ### 📚 Atualmente estudando
 
 - Machine Learning e fundamentos de Inteligência Artificial.
-- Python e bibliotecas para análise de dados.
+- Algoritmos de otimização e Gradient Descent.
+- Análise e tratamento de dados com Python.
 - Estruturas de Dados e Algoritmos.
 - SQL e bancos de dados.
-- Computação em Nuvem com AWS.
+- Computação em Nuvem e serviços AWS.
+
+---
+
+### 🎯 Objetivo profissional
+
+Desenvolver soluções inteligentes utilizando programação, dados e Machine Learning, buscando transformar problemas reais em oportunidades de inovação.
 
 ---
 
 ### 📫 Vamos nos conectar?
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thvdora)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](COLOQUE_SEU_LINKEDIN_AQUI)
+<div align="left">
+  <a href="https://github.com/thvdora">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="SEU_LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</div>
