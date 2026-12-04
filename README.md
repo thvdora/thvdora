@@ -23,7 +23,8 @@
 <img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=14&color=D98FB3&center=false&vCenter=true&width=600&height=45&repeat=false&lines=%3E+SOBRE+MIM" alt="Sobre mim"/>
 
 <p>
-Me chamo Isadora Soares Couto, tenho 19 anos e sou de São Paulo. Atualmente, sou aluna Prouni em ciência da computação na Faculdade de Informática e Administração Paulista (FIAP). Sou apaixonada pelo mundo de tecnologia e compartilho essa minha paixão através dos meus aprendizados!
+Me chamo Isadora Soares Couto, tenho 19 anos e sou de São Paulo. 
+Atualmente, sou aluna Prouni 100% de ciência da computação na Faculdade de Informática e Administração Paulista. Sou apaixonada pelo mundo de tecnologia e compartilho essa minha paixão através dos meus aprendizados.
 </p>
 
 <table align="left">
