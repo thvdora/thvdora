@@ -13,9 +13,6 @@ Atualmente, meu foco é desenvolver minhas habilidades em Inteligência Artifici
 <p>
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fthvdora&query=%24.public_repos&label=REPOSIT%C3%93RIOS&color=8A63D2&style=for-the-badge&logo=github" />
   <img src="https://komarev.com/ghpvc/?username=thvdora&label=VISUALIZA%C3%87%C3%95ES&color=E76F51&style=for-the-badge" />
-  <img src="https://img.shields.io/github/stars/thvdora/thvdora?label=ESTRELAS%20DO%20PERFIL&style=for-the-badge&color=238636" />
-  <img src="https://img.shields.io/github/followers/thvdora?label=SEGUIDORES&style=for-the-badge&color=2675C9" />
-</p>
 
 ---
 
