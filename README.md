@@ -6,9 +6,9 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:FFF7FB,35:FDEBF3,70:F9D6E7,100:F3B8D2&animation=fadeIn" alt=""/>
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=26&duration=2000&color=D98FB3&left=true&vCenter=true&width=850&height=60&repeat=false&lines=ISADORA+COUTO" alt="Isadora Couto"/>
+<img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=26&duration=2000&color=D98FB3&center=false&vCenter=true&width=850&height=60&repeat=false&lines=ISADORA+COUTO" alt="Isadora Couto"/>
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=12&duration=2500&pause=800&color=9A5E79&left=true&vCenter=true&width=850&height=35&lines=Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%40+FIAP;IA+%2B+Machine+Learning;AWS+Cloud;Explorando+Neurotecnologia" alt="Estudante de Ciência da Computação na FIAP"/>
+<img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=12&duration=2500&pause=800&color=9A5E79&center=false&vCenter=true&width=850&height=35&lines=Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%40+FIAP;IA+%2B+Machine+Learning;AWS+Cloud;Explorando+Neurotecnologia" alt="Estudante de Ciência da Computação na FIAP"/>
 
 </div>
 
@@ -20,7 +20,7 @@
 
 <div align="left">
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=14&color=D98FB3&left=true&vCenter=true&width=600&height=45&repeat=false&lines=%3E+SOBRE+MIM" alt="Sobre mim"/>
+<img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=14&color=D98FB3&center=false&vCenter=true&width=600&height=45&repeat=false&lines=%3E+SOBRE+MIM" alt="Sobre mim"/>
 
 <p>
 Me chamo Isadora Soares Couto, tenho 19 anos e sou de São Paulo. Atualmente, sou aluna Prouni em ciência da computação na Faculdade de Informática e Administração Paulista (FIAP). Sou apaixonada pelo mundo de tecnologia e compartilho essa minha paixão através dos meus aprendizados!
@@ -43,31 +43,43 @@ Me chamo Isadora Soares Couto, tenho 19 anos e sou de São Paulo. Atualmente, so
 <!-- LINGUAGENS, TECNOLOGIAS E FERRAMENTAS -->
 <!-- ====================================================== -->
 
-<div align="left">
+<table width="100%" align="left">
+<tr>
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=14&color=D98FB3&left=true&vCenter=true&width=600&height=45&repeat=false&lines=%3E+LINGUAGENS" alt="Linguagens"/>
+<td width="33%" valign="top">
+
+<img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=12&color=D98FB3&center=false&vCenter=true&width=300&height=45&repeat=false&lines=%3E+LINGUAGENS" alt="Linguagens"/>
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=py,cpp,mysql&theme=light" alt="Python, C++ e SQL"/>
+<img src="https://skillicons.dev/icons?i=py,cpp,mysql&theme=light" alt="Python, C++ e MySQL"/>
 
-<br><br>
+</td>
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=14&color=D98FB3&left=true&vCenter=true&width=600&height=45&repeat=false&lines=%3E+TECNOLOGIAS" alt="Tecnologias"/>
+<td width="33%" valign="top">
+
+<img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=12&color=D98FB3&center=false&vCenter=true&width=300&height=45&repeat=false&lines=%3E+TECNOLOGIAS" alt="Tecnologias"/>
 
 <br>
 
 <img src="https://skillicons.dev/icons?i=aws,git,github&theme=light" alt="AWS, Git e GitHub"/>
 
-<br><br>
+</td>
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=14&color=D98FB3&left=true&vCenter=true&width=600&height=45&repeat=false&lines=%3E+FERRAMENTAS+QUE+USO" alt="Ferramentas que uso"/>
+<td width="33%" valign="top">
+
+<img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=12&color=D98FB3&center=false&vCenter=true&width=350&height=45&repeat=false&lines=%3E+FERRAMENTAS" alt="Ferramentas"/>
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=vscode,pycharm,notion&theme=light" alt="VS Code, PyCharm e Notion"/>
+<img src="https://skillicons.dev/icons?i=vscode,notion&theme=light" alt="VS Code e Notion"/>
 
-</div>
+</td>
+
+</tr>
+</table>
+
+<br clear="all"/>
 
 <br>
 
@@ -79,7 +91,7 @@ Me chamo Isadora Soares Couto, tenho 19 anos e sou de São Paulo. Atualmente, so
 
 <div align="left">
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=14&color=D98FB3&left=true&vCenter=true&width=600&height=45&repeat=false&lines=%3E+FALE+COMIGO" alt="Fale comigo"/>
+<img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=14&color=D98FB3&center=false&vCenter=true&width=600&height=45&repeat=false&lines=%3E+FALE+COMIGO" alt="Fale comigo"/>
 
 <br>
 
@@ -121,4 +133,3 @@ APERTE START PARA CONTINUAR_
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:F3B8D2,50:F9D6E7,100:FFF7FB" alt=""/>
 
 </div>
-```
