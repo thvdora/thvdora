@@ -87,26 +87,6 @@ Atualmente, sou aluna Prouni 100% de ciência da computação na Faculdade de In
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=F3B8D2" alt=""/>
 
 <!-- ====================================================== -->
-<!-- CONTATO -->
-<!-- ====================================================== -->
-
-<div align="left">
-
-<img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=14&color=D98FB3&center=false&vCenter=true&width=600&height=45&repeat=false&lines=%3E+FALE+COMIGO" alt="Fale comigo"/>
-
-<br>
-
-<a href="https://www.linkedin.com/in/isadora-couto"><img src="./assets/linkedin-badge.svg" height="28" alt="LinkedIn"/></a>
-<a href="mailto:isadoracoutosoares@gmail.com"><img src="https://img.shields.io/badge/GMAIL-21262D?style=for-the-badge&logo=gmail&logoColor=D98FB3&labelColor=21262D" height="28" alt="Gmail"/></a>
-<a href="https://www.instagram.com/thvdora/"><img src="https://img.shields.io/badge/INSTAGRAM-21262D?style=for-the-badge&logo=instagram&logoColor=D98FB3&labelColor=21262D" height="28" alt="Instagram"/></a>
-
-</div>
-
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=F3B8D2" alt=""/>
-
-<!-- ====================================================== -->
 <!-- CONTRIBUIÇÕES E RODAPÉ -->
 <!-- ====================================================== -->
 
