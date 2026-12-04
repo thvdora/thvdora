@@ -21,8 +21,7 @@
 <img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=14&color=D98FB3&center=true&vCenter=true&width=600&height=45&repeat=false&lines=%3E+SOBRE+MIM" alt="Sobre mim"/>
 
 <p>
-Oi, eu sou a <b>Isadora</b>! Sou estudante de Ciência da Computação na <b>FIAP</b>,<br>
-com interesse em <b>IA</b>, <b>Machine Learning</b>, <b>Cloud</b> e <b>Neurotecnologia</b>.
+Me chamo Isadora Soares Couto, tenho 19 anos e sou de São Paulo. Atualmente, sou aluna Prouni em ciência da computação na Faculdade de Informática e Administração Paulista (FIAP). Sou apaixonada pelo mundo de tecnologia e compartilho essa minha paixão através dos meus aprendizados!
 </p>
 
 <table align="center">
@@ -30,25 +29,6 @@ com interesse em <b>IA</b>, <b>Machine Learning</b>, <b>Cloud</b> e <b>Neurotecn
 <td valign="middle"><img src="./assets/pink-gamepad.svg" width="26" alt="Controle de videogame rosa"/></td>
 <td valign="middle">Gosto de aprender com projetos, resolver problemas e transformar ideias em sistemas reais.</td>
 </tr>
-</table>
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=F3B8D2" alt=""/>
-
-<!-- ====================================================== -->
-<!-- MINHA JORNADA -->
-<!-- ====================================================== -->
-<div align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=14&color=D98FB3&center=true&vCenter=true&width=600&height=45&repeat=false&lines=%3E+MINHA+JORNADA" alt="Minha jornada"/>
-
-<table align="center">
-<tr><td><code>QUEM SOU</code></td><td>Eu sou a Isadora Couto (@thvdora)</td></tr>
-<tr><td><code>O QUE ESTUDO</code></td><td>Curso Ciência da Computação</td></tr>
-<tr><td><code>ONDE ESTUDO</code></td><td>Estudo na FIAP</td></tr>
-<tr><td><code>MEUS INTERESSES</code></td><td>Me interesso por IA, Machine Learning e AWS Cloud</td></tr>
-<tr><td><code>MINHA MISSÃO ATUAL</code></td><td>Estou explorando Neurotecnologia</td></tr>
 </table>
 
 </div>
