@@ -28,15 +28,22 @@ Busco constantemente desenvolver minhas habilidades e construir soluções tecno
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white)
 
+
 ### 🤖 Estatísticas
 
 <table>
   <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=thvdora&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=false&locale=pt-br" />
+    <td width="55%">
+      <img
+        src="https://github-readme-stats.vercel.app/api?username=thvdora&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=false&locale=pt-br"
+        width="100%"
+      />
     </td>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thvdora&layout=compact&theme=tokyonight&hide_border=false&locale=pt-br" />
+    <td width="45%">
+      <img
+        src="https://github-readme-stats.vercel.app/api/top-langs/?username=thvdora&layout=donut&langs_count=6&theme=tokyonight&hide_border=false&locale=pt-br"
+        width="100%"
+      />
     </td>
   </tr>
 </table>
