@@ -22,30 +22,22 @@ Atualmente, meu foco é desenvolver minhas habilidades em Inteligência Artifici
 ### 🤖 Linguagens e Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,aws,git,github,vscode&theme=dark&perline=6" height="42" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" height="22" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" height="22" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" height="22" />
-  <img src="https://img.shields.io/badge/NoSQL-59666C?style=flat-square" height="22" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,aws,git,github,vscode&theme=dark" height="36" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" height="20" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" height="20" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" height="20" />
+  <img src="https://img.shields.io/badge/NoSQL-59666C?style=flat-square" height="20" />
 </p>
 
 ### 🤖 Estatísticas
 
-<p>
-  <a href="https://github.com/thvdora">
-    <img
-      src="https://github-readme-stats.vercel.app/api?username=thvdora&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=false&locale=pt-br&card_width=520&custom_title=Estat%C3%ADsticas%20do%20GitHub%20de%20Isadora"
-      height="195"
-      align="center"
-    />
-  </a>
-  &nbsp;
-  <a href="https://github.com/thvdora">
-    <img
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=thvdora&layout=normal&langs_count=6&theme=tokyonight&hide_border=false&locale=pt-br&card_width=340&custom_title=Tecnologias"
-      height="195"
-      align="center"
-    />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="60%" valign="top">
+      <img src="./profile/stats.svg" alt="Estatísticas do GitHub" width="100%" />
+    </td>
+    <td width="40%" valign="top">
+      <img src="./profile/top-langs.svg" alt="Distribuição percentual das linguagens" width="100%" />
+    </td>
+  </tr>
+</table>
