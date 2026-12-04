@@ -1,9 +1,18 @@
+<h1 align="center">👩🏻‍💻 Isadora Couto</h1>
 
-<h1 align="left">👩🏻‍💻 Isadora Couto</h1>
+<h3 align="center">Computer Science Student | Machine Learning & Artificial Intelligence</h3>
 
-**Estudante de Ciência da Computação | Machine Learning & Inteligência Artificial**
+<p align="center">
+  <img src="https://img.shields.io/badge/Área-Machine%20Learning-8A63D2?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Área-Data%20Science-3988C9?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Cloud-AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
+</p>
 
-Sou Isadora Couto, estudante de Ciência da Computação na FIAP, com bolsa integral pelo ProUni. Tenho interesse em tecnologia, Inteligência Artificial, Machine Learning e Ciência de Dados.
+---
+
+### 👩🏻‍💻 Sobre mim
+
+Sou Isadora Couto, estudante de Ciência da Computação na **FIAP**, com bolsa integral pelo ProUni. Tenho interesse em tecnologia, Inteligência Artificial, Machine Learning e Ciência de Dados.
 
 Minha trajetória está sendo construída por meio de projetos acadêmicos e estudos independentes, explorando diferentes áreas da computação e desenvolvendo soluções para problemas reais.
 
@@ -15,47 +24,54 @@ Atualmente, meu foco é desenvolver minhas habilidades em Inteligência Artifici
 
 ### 🤖 Linguagens e Tecnologias
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp,mysql,git,github,vscode,aws" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=html,css,js" />
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,git,github,vscode,aws&theme=dark" />
+</p>
 
-**Bibliotecas e ferramentas de dados**
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+</p>
 
 ---
 
-### 📊 Estatísticas
+### 📊 Estatísticas do GitHub
 
-<div align="center">
-  <img width="32%" src="https://komarev.com/ghpvc/?username=thvdora&label=VISUALIZA%C3%87%C3%95ES&color=E76F51&style=for-the-badge" />
-  <img width="32%" src="https://img.shields.io/github/stars/thvdora?style=for-the-badge&label=ESTRELAS&color=E5B700" />
-  <img width="32%" src="https://img.shields.io/github/followers/thvdora?style=for-the-badge&label=SEGUIDORES&color=2675C9" />
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=thvdora&label=VISUALIZAÇÕES&color=8A63D2&style=for-the-badge" />
+  <img src="https://img.shields.io/github/followers/thvdora?label=SEGUIDORES&style=for-the-badge&color=3988C9" />
+  <img src="https://img.shields.io/github/stars/thvdora?label=ESTRELAS&style=for-the-badge&color=E5B700" />
+</p>
 
-<br/>
+<p align="center">
+  <img width="49%" height="195" src="https://github-readme-stats.vercel.app/api?username=thvdora&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github&locale=pt-br" />
+  <img width="49%" height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thvdora&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&locale=pt-br" />
+</p>
 
-<div align="center">
-  <a href="https://github.com/thvdora">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=thvdora&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=false&locale=pt-br"/>
-  </a>
-  <a href="https://github.com/thvdora">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thvdora&layout=compact&theme=tokyonight&hide_border=false&locale=pt-br"/>
-  </a>
-</div>
+<p align="center">
+  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=thvdora&theme=tokyonight&hide_border=true&locale=pt_BR" />
+</p>
+
+---
+
+### 📈 Evolução no GitHub
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=thvdora&theme=tokyo-night&hide_border=true&area=true" />
+</p>
 
 ---
 
 ### 🚀 Projetos em Destaque
 
-- **FIAP Labs 2026:** Repositório que reúne projetos e atividades desenvolvidos durante minha graduação em Ciência da Computação.
-- **VÃO:** Solução tecnológica voltada à sustentabilidade urbana, com foco na otimização do consumo energético em passarelas.
-- **Manutenção Preditiva – Motiva:** Projeto em desenvolvimento que explora análise de dados e inteligência artificial para identificação de possíveis falhas em equipamentos de infraestrutura.
-- **Análise Estatística FAANG:** Projeto de análise comparativa de empresas de tecnologia utilizando Python, Pandas e conceitos estatísticos.
-- **Rota Livre:** Projeto de inteligência artificial voltado à organização e identificação de informações relacionadas à acessibilidade.
+| Projeto | Descrição |
+|:---|:---|
+| **FIAP Labs 2026** | Repositório acadêmico com projetos desenvolvidos durante a graduação. |
+| **VÃO** | Solução tecnológica voltada à sustentabilidade urbana e otimização energética em passarelas. |
+| **Manutenção Preditiva – Motiva** | Projeto em desenvolvimento que explora análise de dados e IA para identificação de possíveis falhas em equipamentos de infraestrutura. |
+| **Análise Estatística FAANG** | Análise comparativa de empresas de tecnologia utilizando Python, Pandas e conceitos estatísticos. |
+| **Rota Livre** | Projeto de IA voltado à organização e identificação de informações relacionadas à acessibilidade. |
 
 ---
 
@@ -78,11 +94,15 @@ Desenvolver soluções inteligentes utilizando programação, dados e Machine Le
 
 ### 📫 Vamos nos conectar?
 
-<div align="left">
+<p align="center">
   <a href="https://github.com/thvdora">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="SEU_LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-</div>
+</p>
+
+<p align="center">
+  <i>Always learning, building and exploring new possibilities. ✨</i>
+</p>
